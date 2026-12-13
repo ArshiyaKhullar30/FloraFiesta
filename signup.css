@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/017/779/992/large_2x/top-view-floral-background-with-plenty-of-copy-space-perfect-for-website-backgrounds-social-media-posts-advertising-packaging-etc-vibrant-flowers-lush-greenery-shallow-depth-of-field-photo.jpg);
+    background-size: cover;
+    background-position: center;
+    color: rgb(204, 19, 50);
+}
+
+.container {
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.081);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgb(0, 0, 0);
+    margin: 100px auto;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin: 15px 0;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 95%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #671252;
+    color: rgb(249, 247, 247);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a51d66;
+}
+
+#message {
+    margin-top: 20px;
+    color: black;
+    font-weight: bold;
+}
